@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "markdown-editor",
+  "name": "Markdown Editor",
+  "version": "0.1.1",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Utilities"
+}

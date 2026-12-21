@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "rss-reader",
+  "name": "RSS Reader",
+  "version": "0.5.5",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "News",
+  "size": 1412800,
+  "sha256": "4adf0b759ec1a5beb9e47b3f7a3382b6977e7c1c1eb96f5d1c0c4e7af154f9c9"
+}

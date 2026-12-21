@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "clock",
+  "name": "Clock",
+  "version": "0.2.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Utilities",
+  "size": 1141792,
+  "sha256": "5e1fb9d45c358d74bc70244b09108e1c316587621ad7bc718a2b5bf285e7ae0a"
+}

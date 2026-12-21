@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "tamagotchi",
+  "name": "Phosphor Pet",
+  "version": "1.0.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Games",
+  "size": 1084096,
+  "sha256": "ba3f505c9af2097a18d9a7071a860f3661f4a4b13b16eaff6657c85ad034b143"
+}

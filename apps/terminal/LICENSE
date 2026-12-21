@@ -1,0 +1,51 @@
+Cardputer OS — Terminal Application (`apps/terminal/`)
+======================================================
+
+The original application code under `apps/terminal/src/` is part of the
+Cardputer OS / ADV Console repository.
+
+Third-Party Dependency Notices
+------------------------------
+
+1. LibSSH-ESP32 (v5.10.0) / libssh (v0.11.5)
+   - Project URL: https://github.com/ewpa/LibSSH-ESP32
+   - Homepage:    https://www.ewan.cc/node/157
+   - Upstream:    https://www.libssh.org (commit a09fdd00, branch stable-0.11)
+   - License:     GNU Lesser General Public License v2.1 or later (LGPL-2.1-or-later)
+                  with portions under the 2-Clause BSD License.
+   - Note on static linking: Because ESP32 firmware binaries statically link
+     LibSSH-ESP32 into `app.bin`, distributing compiled binaries must comply
+     with LGPL-2.1 Section 6 (e.g., providing corresponding source code or
+     object/relinking materials and retaining the LGPL-2.1 and BSD notices).
+
+   Retained 2-Clause BSD Notice from LibSSH-ESP32 (`BSD`):
+
+   Copyright (c) 2000 Markus Friedl. All rights reserved.
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+    1. Redistributions of source code must retain the above copyright
+       notice, this list of conditions and the following disclaimer.
+    2. Redistributions in binary form must reproduce the above copyright
+       notice, this list of conditions and the following disclaimer in the
+       documentation and/or other materials provided with the distribution.
+
+   THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+   OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+   INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+   NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+   THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+   The complete LGPL-2.1 license text is included in the installed PlatformIO
+   package at `.pio/libdeps/app-terminal/LibSSH-ESP32/COPYING` and upstream at
+   https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt.
+
+2. Shared Cardputer OS Dependencies (pinned in `platformio.ini`)
+   - M5Cardputer 1.1.1 / M5Unified 0.2.29 / M5GFX 0.2.36 (MIT License)
+   - ArduinoJson 7.4.3 (MIT License)
+   - Arduino-ESP32 2.0.16 / ESP-IDF 4.4 / mbedTLS (Apache-2.0 / LGPL-2.1)

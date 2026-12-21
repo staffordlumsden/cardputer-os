@@ -1,0 +1,8 @@
+{
+  "name": "cardputer-os-keyboard",
+  "version": "0.1.0",
+  "description": "Normalised keyboard input with debounce and repeat for Cardputer ADV (TCA8418)",
+  "dependencies": {
+    "m5stack/M5Cardputer": "^1.1.0"
+  }
+}

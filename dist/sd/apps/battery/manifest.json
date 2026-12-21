@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "battery",
+  "name": "Battery",
+  "version": "0.1.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Diagnostics",
+  "size": 1023632,
+  "sha256": "158a97f075ecb9a180ed3db31994926fb1ce18174402c4e6e1880683f53113d7"
+}

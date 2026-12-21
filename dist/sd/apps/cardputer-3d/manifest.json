@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "cardputer-3d",
+  "name": "Cardputer 3D",
+  "version": "0.1.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Utilities",
+  "size": 1023600,
+  "sha256": "33871d488980fed609e1c92e059c896cfe6d9fa5201844dc4f3a59ebb4471b6d"
+}

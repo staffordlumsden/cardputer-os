@@ -1,0 +1,9 @@
+{
+  "name": "cardputer-os-remotecast",
+  "version": "0.1.0",
+  "description": "Interactive WebSocket external screen broadcast and remote keyboard injection for Cardputer OS",
+  "dependencies": {
+    "cardputer-os-display": "*",
+    "cardputer-os-keyboard": "*"
+  }
+}

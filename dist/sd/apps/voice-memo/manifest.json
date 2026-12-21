@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "voice-memo",
+  "name": "Voice Memo",
+  "version": "1.0.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Audio",
+  "size": 1071664,
+  "sha256": "3b5470dc2a1a181d4b1ff34bd17bc3e4bc3585a97b595f2d87fbd1ba648149a0"
+}

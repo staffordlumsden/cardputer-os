@@ -1,0 +1,8 @@
+{
+  "name": "cardputer-os-config",
+  "version": "0.1.0",
+  "description": "Persistent display and launcher configuration schema for Cardputer OS",
+  "dependencies": {
+    "bblanchon/ArduinoJson": "^7.2.0"
+  }
+}

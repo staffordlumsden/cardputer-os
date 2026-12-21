@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Atom Example</title>
+  <subtitle>An &lt;Atom&gt; feed</subtitle>
+  <entry>
+    <title>Atom First</title>
+    <link rel="self" href="https://example.org/api/first" />
+    <link rel="alternate" href="https://example.org/first?a=1&amp;b=2" />
+    <id>tag:example.org,2026:first</id>
+    <published>2026-11-27T01:02:03Z</published>
+    <summary type="html">&lt;p&gt;Summary with &#8217;entity&#8217;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title type="html">Atom &lt;b&gt;Second&lt;/b&gt;</title>
+    <link href="https://example.org/second" />
+    <id>tag:example.org,2026:second</id>
+    <updated>2026-11-26T04:05:06Z</updated>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>Nested XHTML content.</p><p>Second paragraph.</p></div></content>
+  </entry>
+</feed>

@@ -1,0 +1,5 @@
+{
+  "name": "cardputer-os-installer",
+  "version": "0.1.0",
+  "description": "SD app catalogue enumeration, manifest validation, SHA-256 verification and ota_0 installer for ADV Console"
+}

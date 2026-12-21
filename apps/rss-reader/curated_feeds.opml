@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>ADV Console — Sample Curated Feeds</title>
+    <dateCreated>Fri, 27 Nov 2026 20:56:47 +1100</dateCreated>
+  </head>
+  <body>
+    <outline text="Australian &amp; World News" title="Australian &amp; World News">
+      <outline type="rss" text="ABC News (Just In)" title="ABC News (Just In)" xmlUrl="https://www.abc.net.au/news/feed/51120/rss.xml" htmlUrl="https://www.abc.net.au/news" />
+      <outline type="rss" text="The Sydney Morning Herald" title="The Sydney Morning Herald" xmlUrl="https://www.smh.com.au/rss/feed.xml" htmlUrl="https://www.smh.com.au" />
+      <outline type="rss" text="The Guardian Australia" title="The Guardian Australia" xmlUrl="https://www.theguardian.com/au/rss" htmlUrl="https://www.theguardian.com/au" />
+      <outline type="rss" text="The Conversation (Australia)" title="The Conversation (Australia)" xmlUrl="https://theconversation.com/au/articles.atom" htmlUrl="https://theconversation.com/au" />
+      <outline type="rss" text="BBC News (World)" title="BBC News (World)" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://www.bbc.com/news/world" />
+    </outline>
+    <outline text="Higher Education, Legal Tech &amp; Linguistics" title="Higher Education, Legal Tech &amp; Linguistics">
+      <outline type="rss" text="Inside Higher Ed" title="Inside Higher Ed" xmlUrl="https://www.insidehighered.com/rss/feed/ihe" htmlUrl="https://www.insidehighered.com" />
+      <outline type="rss" text="Artificial Lawyer" title="Artificial Lawyer" xmlUrl="https://www.artificiallawyer.com/feed/" htmlUrl="https://www.artificiallawyer.com" />
+      <outline type="rss" text="LawNext (LawSites)" title="LawNext (LawSites)" xmlUrl="https://www.lawnext.com/feed" htmlUrl="https://www.lawnext.com" />
+      <outline type="rss" text="Language Log" title="Language Log" xmlUrl="https://languagelog.ldc.upenn.edu/nll/?feed=rss2" htmlUrl="https://languagelog.ldc.upenn.edu/nll/" />
+    </outline>
+    <outline text="Local AI, LLMs &amp; AI Research" title="Local AI, LLMs &amp; AI Research">
+      <outline type="rss" text="Simon Willison's Weblog" title="Simon Willison's Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net" />
+      <outline type="rss" text="Ollama Blog" title="Ollama Blog" xmlUrl="https://ollama.com/blog/rss.xml" htmlUrl="https://ollama.com/blog" />
+      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog" />
+      <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/feed/basic/" htmlUrl="https://deepmind.google/blog/" />
+      <outline type="rss" text="Google AI Blog" title="Google AI Blog" xmlUrl="https://blog.google/technology/ai/rss/" htmlUrl="https://blog.google/technology/ai/" />
+      <outline type="rss" text="MIT Technology Review" title="MIT Technology Review" xmlUrl="https://www.technologyreview.com/feed" htmlUrl="https://www.technologyreview.com" />
+    </outline>
+    <outline text="Apple Silicon, Swift, Hardware &amp; Makers" title="Apple Silicon, Swift, Hardware &amp; Makers">
+      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" htmlUrl="https://arstechnica.com" />
+      <outline type="rss" text="Six Colors" title="Six Colors" xmlUrl="https://feedpress.me/sixcolors" htmlUrl="https://sixcolors.com" />
+      <outline type="rss" text="Swift.org Blog" title="Swift.org Blog" xmlUrl="https://www.swift.org/atom.xml" htmlUrl="https://www.swift.org/blog/" />
+      <outline type="rss" text="Hackaday" title="Hackaday" xmlUrl="https://hackaday.com/feed/" htmlUrl="https://hackaday.com" />
+      <outline type="rss" text="CNX Software" title="CNX Software" xmlUrl="https://www.cnx-software.com/feed/" htmlUrl="https://www.cnx-software.com" />
+      <outline type="rss" text="Raspberry Pi Blog" title="Raspberry Pi Blog" xmlUrl="https://www.raspberrypi.org/blog/feed/" htmlUrl="https://www.raspberrypi.org/blog/" />
+      <outline type="rss" text="All3DP" title="All3DP" xmlUrl="https://all3dp.com/feed/newsfeed" htmlUrl="https://all3dp.com" />
+    </outline>
+    <outline text="Horology &amp; Watches" title="Horology &amp; Watches">
+      <outline type="rss" text="Fratello Watches" title="Fratello Watches" xmlUrl="https://www.fratellowatches.com/feed/" htmlUrl="https://www.fratellowatches.com" />
+      <outline type="rss" text="Worn &amp; Wound" title="Worn &amp; Wound" xmlUrl="https://wornandwound.com/feed/" htmlUrl="https://wornandwound.com" />
+      <outline type="rss" text="Time+Tide Watches" title="Time+Tide Watches" xmlUrl="https://timeandtidewatches.com/feed/" htmlUrl="https://timeandtidewatches.com" />
+      <outline type="rss" text="HODINKEE" title="HODINKEE" xmlUrl="https://www.hodinkee.com/articles/rss.xml" htmlUrl="https://www.hodinkee.com" />
+    </outline>
+    <outline text="Aviation, Spotting &amp; Travel" title="Aviation, Spotting &amp; Travel">
+      <outline type="rss" text="Australian Aviation" title="Australian Aviation" xmlUrl="https://australianaviation.com.au/feed/" htmlUrl="https://australianaviation.com.au" />
+      <outline type="rss" text="Flightradar24 Blog" title="Flightradar24 Blog" xmlUrl="https://www.flightradar24.com/blog/feed/" htmlUrl="https://www.flightradar24.com/blog/" />
+      <outline type="rss" text="Simple Flying" title="Simple Flying" xmlUrl="https://simpleflying.com/feed/" htmlUrl="https://simpleflying.com" />
+      <outline type="rss" text="Executive Traveller" title="Executive Traveller" xmlUrl="https://www.executivetraveller.com/home/index.rss" htmlUrl="https://www.executivetraveller.com" />
+    </outline>
+    <outline text="Politics, Podcasts, Cricket &amp; Bullion" title="Politics, Podcasts, Cricket &amp; Bullion">
+      <outline type="rss" text="The Bulwark" title="The Bulwark" xmlUrl="https://api.substack.com/feed/podcast/87281.rss" htmlUrl="https://www.thebulwark.com" />
+      <outline type="rss" text="Pod Save America" title="Pod Save America" xmlUrl="https://audioboom.com/channels/5166624.rss" htmlUrl="https://crooked.com/podcast-series/pod-save-america/" />
+      <outline type="rss" text="ESPNcricinfo" title="ESPNcricinfo" xmlUrl="https://www.espncricinfo.com/rss/content/story/feeds/0.xml" htmlUrl="https://www.espncricinfo.com" />
+      <outline type="rss" text="BullionStar Blog" title="BullionStar Blog" xmlUrl="https://www.bullionstar.com/rss" htmlUrl="https://www.bullionstar.com/blogs/" />
+    </outline>
+  </body>
+</opml>

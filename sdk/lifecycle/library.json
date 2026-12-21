@@ -1,0 +1,5 @@
+{
+  "name": "cardputer-os-lifecycle",
+  "version": "0.1.0",
+  "description": "App identity, return-to-launcher, and cooperative/one-shot boot helpers"
+}

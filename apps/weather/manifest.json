@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "weather",
+  "name": "Weather",
+  "version": "0.1.2",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Weather"
+}

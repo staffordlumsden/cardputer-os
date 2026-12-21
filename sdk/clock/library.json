@@ -1,0 +1,5 @@
+{
+  "name": "cardputer-os-clock",
+  "version": "0.1.0",
+  "description": "Manual and network-synchronised local clock service for ADV Console"
+}

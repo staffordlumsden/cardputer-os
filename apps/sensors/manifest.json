@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "sensors",
+  "name": "Sensors",
+  "version": "0.1.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Diagnostics"
+}

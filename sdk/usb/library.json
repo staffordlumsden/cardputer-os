@@ -1,0 +1,8 @@
+{
+  "name": "cardputer-os-usb",
+  "version": "0.1.0",
+  "description": "USB mass-storage bridge for the Cardputer ADV SD card",
+  "dependencies": {
+    "cardputer-os-storage": "*"
+  }
+}

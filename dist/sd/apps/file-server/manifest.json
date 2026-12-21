@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "file-server",
+  "name": "File Server",
+  "version": "0.2.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Network",
+  "size": 1047648,
+  "sha256": "689d32d59099ea91da62e0445c03183ff4c942bba06561245d3a658edeea2eba"
+}

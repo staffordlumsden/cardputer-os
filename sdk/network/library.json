@@ -1,0 +1,5 @@
+{
+  "name": "cardputer-os-network",
+  "version": "0.1.0",
+  "description": "Non-blocking Wi-Fi scan, connection and saved-credential service for ADV Console"
+}

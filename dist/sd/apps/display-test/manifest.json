@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "display-test",
+  "name": "Display Test",
+  "version": "0.2.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Diagnostics",
+  "size": 546848,
+  "sha256": "fe94d78d325ff338f7dc8b1fa7d115ab55f53ef2fbf28e5ff50a1b6486a0fa58"
+}

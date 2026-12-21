@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "mp3-player",
+  "name": "MP3 Player",
+  "version": "0.1.1",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Media",
+  "size": 1167392,
+  "sha256": "d3b6810d550b21e7e4a8c79c5dd3f48cfc683e06f4bf99801eb94729dc074bd2"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "cardputer-os-fileserver",
+  "version": "0.1.0",
+  "description": "Wi-Fi HTTP SD-card file server and path safety utilities for ADV Console"
+}

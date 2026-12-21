@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example &amp; News</title>
+    <description><![CDATA[Fresh <b>technology</b> and law news.]]></description>
+    <item>
+      <title>First &amp; Article</title>
+      <link>https://example.com/first</link>
+      <guid>urn:example:first</guid>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 +1100</pubDate>
+      <description><![CDATA[<p>First paragraph.</p><p>Second&nbsp;paragraph with &amp; entities.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Second <em>Article</em>]]></title>
+      <link>https://example.com/second</link>
+      <dc:date>2026-11-26T09:00:00Z</dc:date>
+      <content:encoded><![CDATA[<div>Embedded content.</div><ul><li>One</li><li>Two</li></ul>]]></content:encoded>
+      <description>Short summary.</description>
+    </item>
+  </channel>
+</rss>

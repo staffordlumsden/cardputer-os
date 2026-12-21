@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "matrix-rain",
+  "name": "Matrix Rain",
+  "version": "0.2.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Utilities"
+}

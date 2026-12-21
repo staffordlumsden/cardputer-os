@@ -1,0 +1,11 @@
+{
+  "name": "cardputer-os-display",
+  "version": "0.1.0",
+  "description": "Internal ST7789V2 and external SPI display abstraction for Cardputer OS",
+  "dependencies": {
+    "m5stack/M5Cardputer": "^1.1.0",
+    "m5stack/M5GFX": "^0.2.15",
+    "cardputer-os-config": "*",
+    "cardputer-os-storage": "*"
+  }
+}

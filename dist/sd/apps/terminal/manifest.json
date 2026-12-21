@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "terminal",
+  "name": "Terminal",
+  "version": "0.1.3",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Network",
+  "size": 1507664,
+  "sha256": "17ca8b5dbfca692a9fc7ea2a38885da455df98a65f0bda8ad414d7809f1ca76d"
+}
