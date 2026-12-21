@@ -87,16 +87,19 @@
 
     .topbar-right {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 12px;
       font-size: 12px;
     }
 
     .btn-inv {
+      display: inline-block;
       font-family: var(--font);
       font-size: 12px;
       font-weight: 700;
       text-transform: uppercase;
+      text-decoration: none;
       background: var(--blk);
       color: var(--main);
       border: 1px solid var(--blk);
@@ -561,6 +564,7 @@
     <header class="topbar">
       <span>ADV CONSOLE // CARDPUTER-OS</span>
       <span class="topbar-right">
+        <a class="btn-inv" href="https://github.com/staffordlumsden/cardputer-os">[ GITHUB REPOSITORY ]</a>
         <span>PHOSPHOR/83 · v1.0</span>
         <span>ESP32-S3 · 8 MiB FLASH</span>
         <button class="btn-inv" id="crtToggle" type="button" aria-pressed="false">[CRT: OFF]</button>
