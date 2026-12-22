@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "yssy-freight",
+  "name": "YSSY Night Freight",
+  "version": "1.0.0",
+  "target": "cardputer-adv",
+  "binary": "app.bin",
+  "sdk_version": 1,
+  "external_display": true,
+  "internal_display": true,
+  "category": "Games",
+  "size": 769008,
+  "sha256": "49e8a866d658a1a5e6ec39edffdf36fdc120574a40c9bfc21acffdee808f34d2"
+}

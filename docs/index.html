@@ -575,7 +575,7 @@
       <a href="#vision">[01] Vision</a>
       <a href="#architecture">[02] Flash &amp; SD Library</a>
       <a href="#displays">[03] Internal vs External</a>
-      <a href="#apps">[04] App Library (15)</a>
+      <a href="#apps">[04] App Library (16)</a>
       <a href="#collaborators">[05] Collaborators</a>
     </nav>
 
@@ -602,7 +602,7 @@
             </p>
             <div class="actions">
               <a class="btn btn-primary" href="#architecture">[ FLASH ARCHITECTURE ]</a>
-              <a class="btn" href="#apps">[ BROWSE 15 APPS ]</a>
+              <a class="btn" href="#apps">[ BROWSE 16 APPS ]</a>
               <a class="btn" href="#displays">[ DUAL DISPLAYS ]</a>
             </div>
           </div>
@@ -729,7 +729,8 @@
 │   ├── mp3-player/     {manifest.json, app.bin}
 │   ├── rss-reader/     {manifest.json, app.bin}
 │   ├── terminal/       {manifest.json, app.bin}
-│   └── ... (15 packages total)
+│   ├── yssy-freight/   {manifest.json, app.bin}
+│   └── ... (16 packages total)
 ├── documents/          Markdown notes
 └── recordings/         Voice memos</div>
               <div class="muted" style="font-size:11px;">
@@ -806,7 +807,7 @@
       <section id="apps" class="panel">
         <div class="panel-title">
           <span>[04] SD-CARD APPLICATION LIBRARY</span>
-          <span>15 PACKAGES · 12 REMOTE CAST</span>
+          <span>16 PACKAGES · 12 REMOTE CAST</span>
         </div>
         <div class="panel-body">
           <p class="muted" style="margin-bottom:10px;">
@@ -814,7 +815,7 @@
           </p>
 
           <div class="filter-bar" role="group" aria-label="Filter applications by category">
-            <button class="filter-btn is-active" type="button" data-cat="ALL">All (15)</button>
+            <button class="filter-btn is-active" type="button" data-cat="ALL">All (16)</button>
             <button class="filter-btn" type="button" data-cat="Utilities">Utilities</button>
             <button class="filter-btn" type="button" data-cat="Network">Network</button>
             <button class="filter-btn" type="button" data-cat="Media">Media &amp; Audio</button>
@@ -845,6 +846,7 @@
                 <tr data-group="Media"><td><strong>MP3 Player</strong> <span class="tag" style="margin:0 0 0 4px;font-size:10px;padding:0 4px;">RC</span></td><td>0.1.1</td><td class="cat">Media</td><td>SD-card MP3 player with folder picker, external playlist UI, and internal transport controls.</td></tr>
                 <tr data-group="Media"><td><strong>Voice Memo</strong> <span class="tag" style="margin:0 0 0 4px;font-size:10px;padding:0 4px;">RC</span></td><td>1.0.0</td><td class="cat">Audio</td><td>16 kHz I2S/DMA audio recorder and player saving memos to <code>SD:/recordings/</code>.</td></tr>
                 <tr data-group="Games"><td><strong>Phosphor Pet</strong> <span class="tag" style="margin:0 0 0 4px;font-size:10px;padding:0 4px;">RC</span></td><td>1.0.0</td><td class="cat">Games</td><td>Tamagotchi-style virtual pet with persistent <code>save.json</code> state on SD.</td></tr>
+                <tr data-group="Games"><td><strong>YSSY Night Freight</strong></td><td>1.0.0</td><td class="cat">Games</td><td>Full-colour 16-bit side-scrolling arcade game flying a UPS Boeing 747-8F over Sydney Harbour &amp; Botany Bay with 4 time-of-day themes, PAPI Runway 34L landings, radar HUD on the internal LCD, and speaker SFX.</td></tr>
                 <tr data-group="Diagnostics"><td><strong>Battery</strong> <span class="tag" style="margin:0 0 0 4px;font-size:10px;padding:0 4px;">RC</span></td><td>0.1.0</td><td class="cat">Diagnostics</td><td>Voltage, current, charge estimate, and telemetry graphing.</td></tr>
                 <tr data-group="Diagnostics"><td><strong>Sensors</strong> <span class="tag" style="margin:0 0 0 4px;font-size:10px;padding:0 4px;">RC</span></td><td>0.1.0</td><td class="cat">Diagnostics</td><td>Live IMU and onboard sensor readouts in dual-screen amber frames.</td></tr>
                 <tr data-group="Diagnostics"><td><strong>Display Test</strong></td><td>0.2.0</td><td class="cat">Diagnostics</td><td>Minimal reference app verifying RGBCMYWK bars, rotation, and shared SDK wiring.</td></tr>
@@ -858,6 +860,11 @@
             Live captures from the external 320×240 PHOSPHOR/83 display via Remote Cast and the File Server browser interface (omitting uncaptured apps and any view containing personal locations or LAN addresses).
           </p>
           <div class="gallery-grid" id="galleryGrid">
+            <figure class="gallery-card">
+              <img src="screenshots/yssy-freight.png" alt="YSSY Night Freight title splash screen showing a pixel-art UPS Boeing 747-8F flying over Sydney Harbour Bridge and Opera House at sunset." loading="lazy">
+              <strong>YSSY Night Freight — Splash</strong>
+              <span>Games · v1.0.0 · 320×240 full-colour title art</span>
+            </figure>
             <figure class="gallery-card">
               <img src="screenshots/cardputer-3d.png" alt="Cardputer 3D running on the external display showing an interactive 6-axis IMU wireframe of the Cardputer ADV." loading="lazy">
               <strong>Cardputer 3D</strong>
